@@ -11,6 +11,7 @@ export type Project = {
   outcome: string
   images: string[]
   featured?: boolean
+  demoUrl?: string
 }
 
 export const projects: Project[] = [
@@ -201,7 +202,29 @@ overview:
   '/projects/clickpick-marketing.png',
 ],
   },
-  
+  {
+  name: 'KOTOVA ONE',
+  period: '2026',
+  featured: false,
+  demoUrl: 'https://veronica250-bot.github.io/kotova-one/',
+  description: 'Web Application · React · TypeScript',
+  role: 'UX/UI Design · Frontend Development',
+  overview:
+    'A functional web application prototype designed to simplify shift replacement management when unexpected employee absences occur.',
+  challenge:
+    'Helping service managers respond quickly to sudden absences, identify suitable replacement employees and maintain reliable shift coverage.',
+  process:
+    'Defined user needs and key workflows, designed the interface and developed an interactive prototype using React, TypeScript and Vite.',
+  solutions:
+    'A dashboard, shift calendar, open shifts and employee views, including a workflow for identifying and requesting suitable replacements.',
+  outcome:
+    'An independently developed recruitment assignment prototype demonstrating user-centered design, practical problem-solving and frontend development.',
+  images: [
+  '/projects/kotova-one-dashboard.png',
+  '/projects/kotova-one-calendar.png',
+  '/projects/kotova-one-mobile.png',
+],
+},
 {
   name: 'GREEN TRAVELS',
   period: '2025',

@@ -429,8 +429,7 @@ function App() {
       </span>
       <h3>Beyond UX.</h3>
 <p>
-  Website development, WordPress and e-commerce —
-  bringing digital concepts to life.
+Web applications, frontend development and digital experiences — bringing ideas to life.
 </p>
     </div>
 
@@ -731,8 +730,10 @@ function App() {
   <span>
     {String(activeProject! + 1).padStart(2, '0')}
     {' / '}
-    {project.name === 'GREEN TRAVELS' || project.name === 'WEATHER APP'
-      ? 'WEB DEVELOPMENT PROJECT'
+    {project.name === 'KOTOVA ONE'
+  ? 'WEB APPLICATION DEVELOPMENT'
+  : project.name === 'GREEN TRAVELS' || project.name === 'WEATHER APP'
+    ? 'WEB DEVELOPMENT PROJECT'
       : project.name === 'PIENI JÄLKI'
         ? 'E-COMMERCE PROJECT'
         : 'UX & UI CASE STUDY'}
@@ -2623,7 +2624,16 @@ function App() {
   ))
 )}
 
-
+{project.demoUrl && (
+                <a
+                  href={project.demoUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="modal-demo-link"
+                >
+                  View Live Demo ↗
+                </a>
+              )}
 
               <button
                 type="button"
